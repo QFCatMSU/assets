@@ -263,6 +263,23 @@ iframe
 {
 	margin: 0;
 }
+/* links to the previous and next lessons */
+a.pagination-link
+{
+  color: white;
+}
+/* Display Quarto line numbers inside scrollable code blocks */
+pre.numberSource 
+{
+	margin-left: 0;
+	padding-left: 35px;
+}
+/* Keep line numbers clickable without looking like links */
+pre.numberSource code > span > a
+{
+	border-bottom: none !important;
+	cursor: default;
+}
 
 @media print
 {
