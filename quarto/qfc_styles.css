@@ -268,7 +268,11 @@ a.pagination-link
 {
   color: white;
 }
-/* Display Quarto line numbers inside scrollable code blocks */
+a.pagination-link:hover
+{
+	color: yellow;
+}
+/* Avoid clipping Quarto line numbers inside code blocks */
 pre.numberSource 
 {
 	margin-left: 0;
