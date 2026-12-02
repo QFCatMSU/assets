@@ -218,10 +218,6 @@
 {
 	border-bottom: solid 1px;
 } 
-img.fs
-{
-  border-style: none; /* remove border from images */
-}
 .page-layout-full 
 {
   background-color: #18453B !important;
@@ -332,6 +328,10 @@ div.flex-shrink-0
   {
     margin: 0;
   }
+  img.fs
+  {
+    border-style: none !important; /* remove border from images */
+  }
   /* Print complete code blocks rather than scrollable regions */
   pre.sourceCode
   {
@@ -363,8 +363,8 @@ div.flex-shrink-0
 		display: none !important;
 	}
   /* Prevent elements from splitting across printed pages */
-	img, p, h1, h2, h3, h4, figure, li
-	{
+	img, h1, h2, h3, h4, figure
+	{ 
 		break-inside: avoid; 
 	}
   /* Improve page breaks in Firefox */
