@@ -17,17 +17,10 @@ C:\Users\<your-user_name>\.positron\extensions\quarto.quarto-1.###.#\assets\www\
    - delete old changes before adding new changes
 */
 
-/* add equation number to editor */
-span.MJXc-display:after
-{
-/*  counter-increment: eqCount;               
-  content: " ( " counter(eqCount) " )";  */
-}
-
 /* pm-content starts the HTML for the editor windows in Quarto */
 body
 {
-  counter-reset: figCount tableCount; /* eqCount; */
+  counter-reset: figCount tableCount eqCount; 
 }
 
 /* Add a counter to each table with a caption */
@@ -170,4 +163,13 @@ div[id^="fig-"] > p::before
   object-fit: contain;
 }
 
+/* Number display equations that have an attribute tag.
+   Unlabeled equations are not counted.
+   Numbers automatically update as equations are added or removed. */
+.pm-content .ProseMirror-widget:has(+ p > .math[data-type="DisplayMath"])
+.attr-edit-tag::after
+{
+  counter-increment: eqCount;
+  content: " (" counter(eqCount) ")";
+}
 /*********** END QFC CUSTOM EDITOR CSS ***********/
