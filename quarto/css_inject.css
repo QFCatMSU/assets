@@ -148,3 +148,10 @@ span.MJXc-display:after, div[id^="fig-"] > p,
   padding-left: calc((100% - 1000px)/2) !important;
   padding-right: calc((100% - 1000px)/2) !important;
 }
+
+/* Limit image size when not selected in the visual editor */
+.pm-content .pm-figure:not(.ProseMirror-selectednode) .pm-img
+{
+  max-height: 150px !important; /* width adjust to height */
+  object-fit: contain;
+}
