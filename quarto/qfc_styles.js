@@ -658,7 +658,7 @@ function linksToNewWindow()
 			const linkUrl = new URL(links[i].href);
 
 			// Download R and CSV files, or links explicitly marked for download
-			if(linkUrl.pathname.endsWith(".R") || linkUrl.pathname.endsWith(".csv") ||
+			if(linkUrl.pathname.endsWith(".r") || linkUrl.pathname.endsWith(".R") || linkUrl.pathname.endsWith(".csv") ||
 				links[i].classList.contains("dl") || links[i].classList.contains("download"))
 			{
 				links[i].setAttribute("download", "");
