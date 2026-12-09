@@ -30,6 +30,15 @@ This document was created and is maintained by Charlie Belinsky and lives here: 
 
   - I currently use Cascadia Code
 
+### Working directory
+
+In KnitR, the working directory is the qmd file. To make the working directory the project folder, in YAML:
+
+```         
+execute:  
+    dir: project
+```
+
 ## Install Quarto
 
 You need to download and install Quarto version ***1.4***, which, as of November 16, 2023, is the pre-release version.
