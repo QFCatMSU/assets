@@ -11,11 +11,6 @@ C:\Users\<your-user_name>\.positron\extensions\quarto.quarto-1.###.#\assets\www\
 ****/
 
 /* Dark theme has three colors to change: hl, note, table caption */
-/* To-do
-   - test if this works in MAc and Linux
-   - color changes do not seem to be working in light mode
-   - delete old changes before adding new changes
-*/
 
 /* pm-content starts the HTML for the editor windows in Quarto */
 body
