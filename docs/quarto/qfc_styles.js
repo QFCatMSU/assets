@@ -925,3 +925,35 @@ if (document.readyState === "loading") {
 } else {
   initializeResizeAnchoring();
 }
+
+
+
+
+async function loadClassMessage()
+{
+	const siteOffset =
+		document.querySelector('meta[name="quarto:offset"]').content;
+
+	const response =
+		await fetch(siteOffset + "classMessage.html");
+
+	const messageDocument =
+		new DOMParser().parseFromString(
+			await response.text(),
+			"text/html"
+		);
+
+	const messageSource =
+		messageDocument.getElementById("quarto-content");
+
+	messageSource.querySelectorAll("nav, .hidden, script, #quarto-sidebar-glass")
+		.forEach(element => element.remove());
+
+	const messageElement =
+		document.getElementById("class-message");
+
+	messageElement.innerHTML = messageSource.innerHTML;
+	messageElement.hidden = false;
+}
+
+document.addEventListener("DOMContentLoaded", loadClassMessage);
