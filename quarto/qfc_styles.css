@@ -309,10 +309,22 @@ div.flex-shrink-0
   margin-top: 0 !important;
   padding-top: 0 !important;
 }
+.sidebar
+{
+  padding-top: 0;
+}
 .sidebar-header-item
 {
 	font-size: 14px;
 	color: darkred;
+  max-height: 150px;
+  overflow-y: auto;
+}
+.quarto-sidebar-header
+{
+  padding-right: 0px !important;
+  padding-bottom: 10px !important; 
+  padding-top: 0px !important; 
 }
 
 @media print
